@@ -41,7 +41,7 @@ Booking references to try: `ABC123` (refundable), `DEF456` (not refundable), `GH
 ## Notes
 
 - Flights and refund rules are sample data in the code, not a real airline system.
-- The model is set to `llama-3.3-70b-versatile`. If Groq no longer serves it, change that line to a current model ID.
+- The model is set to `openai/gpt-oss-120b`. If Groq no longer serves it, change that line to a current model ID.
 
 ## License
 

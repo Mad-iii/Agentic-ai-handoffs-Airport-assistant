@@ -18,7 +18,7 @@ client = AsyncOpenAI(
 )
 
 model = OpenAIChatCompletionsModel(
-    model="llama-3.3-70b-versatile",
+    model="openai/gpt-oss-120b",
     openai_client=client
 )
 
